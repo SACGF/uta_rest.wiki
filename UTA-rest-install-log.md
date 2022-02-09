@@ -29,4 +29,17 @@ source /opt/uta_rest/venv/uta_rest/bin/activate
 python3 -m pip install --upgrade pip
 python3 -m pip install gunicorn # Install into venv so it gets libraries
 python3 -m pip install -r requirements.txt
+exit # Back to root shell
+
+# Install services
+
+cp ${UTA_REST_INSTALL_DIR}/config/gunicorn.service /lib/systemd/system
+systemctl enable gunicorn
+service gunicorn start
+
+mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.ORIG
+cp ${UTA_REST_INSTALL_DIR}/config/nginx.conf /etc/nginx/
+service nginx restart
 ```
+
+
