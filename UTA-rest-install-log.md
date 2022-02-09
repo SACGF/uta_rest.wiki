@@ -27,5 +27,6 @@ mkdir venv
 python3 -m venv venv/uta_rest
 source /opt/uta_rest/venv/uta_rest/bin/activate
 python3 -m pip install --upgrade pip
+python3 -m pip install gunicorn # Install into venv so it gets libraries
 python3 -m pip install -r requirements.txt
 ```
