@@ -40,6 +40,7 @@ exit # Back to root shell
 # Add your IP address as a quoted string to the ALLOWED_HOSTS list
 
 mkdir -p /var/log/uta_rest
+chown uta_rest /var/log/uta_rest
 cp ${UTA_REST_INSTALL_DIR}/config/gunicorn.service /lib/systemd/system
 systemctl enable gunicorn
 service gunicorn start
