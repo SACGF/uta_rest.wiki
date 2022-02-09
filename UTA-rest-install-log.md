@@ -34,6 +34,7 @@ exit # Back to root shell
 
 # Install services
 
+mkdir -p /var/log/uta_rest
 cp ${UTA_REST_INSTALL_DIR}/config/gunicorn.service /lib/systemd/system
 systemctl enable gunicorn
 service gunicorn start
