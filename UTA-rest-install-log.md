@@ -4,6 +4,7 @@ apt-get update
 apt-get upgrade -y
 
 apt-get install -y git-core python3-venv redis nginx
+apt-get install -y libpq-dev gcc python3-dev # For building psycopg2
 
 # Users and source code
 
