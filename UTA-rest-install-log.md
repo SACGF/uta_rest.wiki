@@ -34,6 +34,11 @@ exit # Back to root shell
 
 # Install services
 
+###### Manual step
+# Find your IP address via: ip a | grep "inet .*eth"
+# edit ${UTA_REST_INSTALL_DIR}/uta_rest/settings.py
+# Add your IP address as a quoted string to the ALLOWED_HOSTS list
+
 mkdir -p /var/log/uta_rest
 cp ${UTA_REST_INSTALL_DIR}/config/gunicorn.service /lib/systemd/system
 systemctl enable gunicorn
