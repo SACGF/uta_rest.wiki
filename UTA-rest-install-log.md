@@ -16,7 +16,7 @@ chown ${SYSTEM_UTA_REST_USER} ${UTA_REST_INSTALL_DIR}
 chgrp ${SYSTEM_UTA_REST_USER} ${UTA_REST_INSTALL_DIR}
 
 su ${SYSTEM_UTA_REST_USER}
-UTA_REST_INSTALL_DIR=/opt/cdot_rest  # Again for user
+UTA_REST_INSTALL_DIR=/opt/uta_rest  # Again for user
 cd ${UTA_REST_INSTALL_DIR}
 if [ ! -e ${UTA_REST_INSTALL_DIR}/.git ]; then
     git clone https://github.com/sacgf/uta_rest.git .
