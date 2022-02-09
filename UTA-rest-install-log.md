@@ -3,7 +3,7 @@ sudo bash
 apt-get update
 apt-get upgrade -y
 
-apt-get install -y git-core python3-venv redis gunicorn nginx
+apt-get install -y git-core python3-venv redis nginx
 
 # Users and source code
 
